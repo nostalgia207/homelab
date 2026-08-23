@@ -6,11 +6,14 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-1A1A1A?style=flat&logo=tailscale&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Status](https://img.shields.io/badge/status-active-success)
 
 ## About
 
-This repo documents a homelab virtualized on Proxmox, with a Docker-based media stack, Active Directory lab, and a monitoring node in progress. I work as an IT Support Technician (Intune, Entra ID, M365, Veeam, Hyper-V day to day) and use this lab to develop skills in Infra and DevOps skills outside of work: Linux administration, containerization, networking.
+This repo documents my homelab virtualized on Proxmox, with a Docker media stack, Active Directory lab, and a monitoring node. I work as an IT Support Technician (Intune, Entra ID, M365, Veeam, Hyper-V day to day) and use this lab to build skills in Linux administration, containerization, networking, and infrastructure as code with Terraform.
+
+I'm mostly using my homelab to experiment with new tech or projects that I might have to do.
 
 
 > [!NOTE]
@@ -21,12 +24,13 @@ This repo documents a homelab virtualized on Proxmox, with a Docker-based media 
 ![Homelab architecture diagram](Images/architecture.png)
 
 **Hypervisor:** Proxmox VE, single node currently, second node planned
+**Infrastructure provisioning:** Terraform with bpg/proxmox provider, remote state on HCP Terraform
 **Remote access:** Tailscale
-**Network:** dual-bridge design — `vmbr0` bridged to the physical LAN, `vmbr1` fully isolated (no physical uplink), routed through an OPNsense firewall VM for WAN/LAN segmentation practice
+**Network:** dual-bridge design - `vmbr0` bridged to the physical LAN, `vmbr1` fully isolated (no physical uplink), routed through an OPNsense firewall VM for WAN/LAN segmentation practice
 
 | VM  | OS                  | Role                                                            |
 | --- | ------------------- | --------------------------------------------------------------- |
-| 100 | Windows Server 2025 | AD DS + DNS + DHCP                                              |
+| 100 | Windows Server 2025 | AD DS, DNS, DHCP                                                |
 | 101 | Ubuntu Server       | Docker host: media stack + Bookstack                            |
 | 105 | Debian              | Docker host: monitoring (Prometheus/Grafana, Pi-hole) *planned* |
 | 150 | OPNsense            | Firewall - isolated lab network, WAN/LAN segmentation practice  |
@@ -46,11 +50,12 @@ This repo documents a homelab virtualized on Proxmox, with a Docker-based media 
 
 ## Skills demonstrated
 
-- **Virtualization**: VM provisioning, disk resizing/expansion (LVM), physical disk passthrough on Proxmox
+- **Virtualization**: VM provisioning, disk resizing/expansion, physical disk passthrough on Proxmox
 - **Containerization**: Docker Compose, bind mounts, backup/restore methodology, container networking
-- **Networking**: dual-bridge segmentation, DHCP/DNS via AD, Tailscale VPN, troubleshooting LAN-vs-VPN service binding issues
+- **Networking**: dual-bridge segmentation, DHCP/DNS via AD, Tailscale VPN, troubleshooting LAN & VPN service binding issues
 - **Identity**: Active Directory Domain Services + DNS/DHCP lab environment
-- **Linux fundamentals**: user/group management, SSH key-based authentication, sshd hardening (disabling password auth and root login)
+- **Linux fundamentals**: user/group management, sshd hardening, basic troubleshooting, package management, etc
+- **Infrastructure as Code:** Terraform provider setup, HCP remote backend, VM lifecycle management on Proxmox
 - **Firewall/network segmentation**: OPNsense deployment on an isolated bridge, WAN/LAN interface assignment, subnet conflict resolution
 - **Systems migration**: full stack migration between hosts using a backup/restore strategy instead of full VM export
 - **Documentation**: (this repo)
@@ -58,11 +63,11 @@ This repo documents a homelab virtualized on Proxmox, with a Docker-based media 
 ## Documentation index
 
 - [`docs/linux/`](./docs/Linux) - Linux Administration
-- [`docs/terraform/`](./docs/Terraform) - HCL basics, local provider, Proxmox provider setup
+- [`docs/terraform/`](./docs/Terraform) - HCL basics, local provider, Proxmox provider setup, SSH auth, remote state with HCP Terraform
 - [`docs/proxmox/`](./docs/proxmox) - VM creation, disk management, node updates
 - [`docs/docker/`](./docs/docker) - Compose syntax, backup/restore, Tailscale access
 - [`docs/networking/`](./docs/networking) - AD DS/DNS/DHCP setup
--  [`docs/OPNsense/`](./docs/OPNsense) - OPNsense lab setup, firewall rules, DHCP/DNS configuration
+- [`docs/OPNsense/`](./docs/OPNsense) - OPNsense lab setup, firewall rules, DHCP/DNS configuration
 - [`docs/services.md`](./docs/Services.md) - service catalog + request flow diagram
 
 ## A note on the data in this repo

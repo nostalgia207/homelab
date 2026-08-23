@@ -2,15 +2,15 @@
 
 ## Media stack (VM 101)
 
-| Service    | Purpose                                       |
-| ---------- | --------------------------------------------- |
-| Jellyfin   | Media server — streams the library to clients |
-| Jellyseerr | Front-end for users to request movies/shows   |
-| Radarr     | Movies library management                     |
-| Sonarr     | Shows library management                      |
-| Bazarr     | Subtitle download and management              |
-| Prowlarr   | Indexer management, feeds Radarr/Sonarr       |
-| Bookstack  | Internal documentation wiki                   |
+| Service    | Purpose                                     |
+| ---------- | ------------------------------------------- |
+| Jellyfin   | Media server                                |
+| Jellyseerr | Front-end for users to request movies/shows |
+| Radarr     | Movies library management                   |
+| Sonarr     | Shows library management                    |
+| Bazarr     | Subtitle download and management            |
+| Prowlarr   | Indexer management, feeds Radarr/Sonarr     |
+| Bookstack  | Internal documentation wiki                 |
 
 ## Monitoring stack (VM 105) - planned
 
