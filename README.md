@@ -1,6 +1,6 @@
 # Homelab Infrastructure
 
-> Self-hosted media internally, documentation, and monitoring stack running on Proxmox. I am slowly building this homelab as a way for me to develop the necessary skills to transition from an IT Support role into DevOps/SRE.
+> Self-hosted media internally, documentation, and monitoring stack running on Proxmox. I am slowly building this homelab as a way for me to develop the necessary skills to transition from an IT Support role into DevOps/SRE/Cloud Engineer.
 
 ![Linux](https://img.shields.io/badge/Linux-2C2C2A?style=flat&logo=linux&logoColor=FCC624)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
