@@ -2,11 +2,13 @@
 
 > Self-hosted media internally, documentation, and monitoring stack running on Proxmox. I am slowly building this homelab as a way for me to develop the necessary skills to transition from an IT Support role into DevOps/SRE.
 
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Tailscale](https://img.shields.io/badge/Tailscale-1A1A1A?style=flat&logo=tailscale&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat&logo=opnsense&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-1A1A1A?style=flat&logo=tailscale&logoColor=white)
+
 
 ## About
 
