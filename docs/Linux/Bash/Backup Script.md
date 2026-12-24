@@ -1,9 +1,9 @@
 ## Showcase of a simple backup script
 
-For standardization let's create a .sh script in **/usr/bin/bash**
+For standardization let's create a .sh script in **/usr/local/bin**
 
 ```bash
-sudo nano /usr/bin/bash/docker_backup.sh
+sudo nano /usr/local/bin/docker_backup.sh
 ```
 
 
@@ -51,3 +51,6 @@ ___
 ```bash
 sudo /usr/local/bin/docker_backup.sh
 ```
+
+> [!NOTE]
+> This was my first version. The current one is [docker_backup.sh](../../../scripts/docker_backup.sh): it restarts only the containers that were running, and keeps the last 7 backups.

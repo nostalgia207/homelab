@@ -39,7 +39,6 @@ For simplicity I'm using the configuration wizard for initial setup and anything
 
 ## LAN
 
-![](../../Pngs/Pasted%20image%2020260628154258.png)
 
 Comes pre-configured with OPNsense's IP and subnet
 

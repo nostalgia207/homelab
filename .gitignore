@@ -1,2 +1,6 @@
 .obsidian/
-terraform.tfvars
+.trash/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
